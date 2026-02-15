@@ -74,5 +74,6 @@ See `privacy-policy.md` for details.
 - `manifest.json`  
   Chrome extension configuration (Manifest V3).
 
-
+![Coachless example](./extension-preview.png)
+![League example](import-in-league.png)
 
