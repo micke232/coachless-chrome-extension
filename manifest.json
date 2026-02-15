@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "Coachless Build Exporter",
+  "version": "1.0.6",
+  "description": "Captures Coachless Save and Update payloads and exports League item set JSON.",
+  "permissions": [
+    "downloads"
+  ],
+  "host_permissions": [
+    "https://coachless.gg/*",
+    "https://api.coachless.gg/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://coachless.gg/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "hook.js"
+      ],
+      "matches": [
+        "https://coachless.gg/*"
+      ]
+    }
+  ]
+}
