@@ -74,38 +74,5 @@ See `privacy-policy.md` for details.
 - `manifest.json`  
   Chrome extension configuration (Manifest V3).
 
-## Output format
-
-Generated JSON follows League of Legends item set format:
-
-```json
-{
-  "title": "Build",
-  "type": "custom",
-  "map": "SR",
-  "mode": "any",
-  "associatedMaps": [11],
-  "associatedChampions": [90],
-  "blocks": [
-    {
-      "type": "Start",
-      "items": [{ "id": "1056", "count": 1 }]
-    }
-  ]
-}
-
-Chrome Web Store notes
-
-Single purpose extension.
-
-Runs only on coachless.gg.
-
-No remote code execution.
-
-Local-only data processing.
-
-License
-
-MIT
 
 
